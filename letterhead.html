@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        /* A4 Paper Setup */
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+        }
+        .page {
+            width: 210mm;
+            height: 297mm;
+            padding: 20mm;
+            box-sizing: border-box;
+            position: relative;
+            background: #fff;
+        }
+
+        /* Header Styling */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 3px solid #1a2a6c; /* Royal Blue */
+            padding-bottom: 15px;
+            margin-bottom: 50px;
+        }
+
+        .company-info {
+            text-align: left;
+        }
+
+        .company-name {
+            font-size: 52pt;
+            font-weight: bold;
+            color: #1a2a6c;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+
+        .tagline {
+            font-size: 26pt;
+            color: #b21f1f; /* Crimson/Royal Accent */
+            font-style: italic;
+            margin-top: 5px;
+        }
+
+        .contact-details {
+            text-align: right;
+            font-size: 10pt;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        /* Footer Styling */
+        footer {
+            position: absolute;
+            bottom: 20mm;
+            left: 20mm;
+            right: 20mm;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+            text-align: center;
+            font-size: 9pt;
+            color: #888;
+        }
+
+        .accent-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: linear-gradient(to right, #1a2a6c, #b21f1f);
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="accent-bar"></div>
+        
+        <header>
+            <div class="company-info">
+                <h1 class="company-name">Femmight</h1>
+                <div class="tagline">The Royal Enterprise</div>
+            </div>
+            
+            <div class="contact-details">
+                <strong>Address:</strong> No. 165 Station Road,<br>
+                Osogbo, Osun State.<br>
+                <strong>Phone:</strong> 07068776291<br>
+                <strong>Email:</strong> femmight22@gmail.com </div>
+        </header>
+
+        <main>
+            </main>
+
+        <footer>
+            Femmight the Royal Enterprise &bull; Excellence in Service &bull; Osogbo, Nigeria
+        </footer>
+    </div>
+</body>
+</html>

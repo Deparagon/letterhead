@@ -1,0 +1,20 @@
+<section class="letter-page tpl-yellow-industrial">
+    <div class="template-main">
+        <header class="template-header" style="margin-top: 13mm;">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_upper}}</h1>
+                    {{#tagline}}<div class="tagline">{{tagline}}</div>{{/tagline}}
+                </div>
+            </div>
+            <ul class="contact-list">
+                {{#phone}}<li>{{phone}}</li>{{/phone}}
+                {{#email}}<li>{{email}}</li>{{/email}}
+                {{#website}}<li>{{website}}</li>{{/website}}
+            </ul>
+        </header>
+        {{#address}}<div class="wide-tagline">{{address}}</div>{{/address}}
+        <div class="letter-body" style="top: 89mm;"></div>
+    </div>
+</section>

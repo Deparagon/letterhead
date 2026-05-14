@@ -1,0 +1,21 @@
+<section class="letter-page tpl-red-blue-corners">
+    <div class="template-main">
+        <header class="template-header">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_name}}</h1>
+                    {{#services}}<div class="tagline">{{services}}</div>{{/services}}
+                </div>
+            </div>
+        </header>
+        {{#tagline}}<div class="wide-tagline">{{tagline}}</div>{{/tagline}}
+        <div class="letter-body"></div>
+        <footer class="footer-contact">
+            {{#phone}}<div>{{phone}}</div>{{/phone}}
+            {{#email}}<div>{{email}}</div>{{/email}}
+            {{#address}}<div>{{address}}</div>{{/address}}
+            {{#website}}<div>{{website}}</div>{{/website}}
+        </footer>
+    </div>
+</section>

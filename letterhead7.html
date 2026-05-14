@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Letterhead 02</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; font-family: "Inter", system-ui, Arial, sans-serif; color:#111827; }
+  .page{ width:190mm; height:277mm; position:relative; background:#fff; border:1px solid #eef2f7; overflow:hidden; }
+
+  .ribbon{
+    position:absolute; left:0; top:0; bottom:0; width:18mm;
+    background: linear-gradient(180deg, #111827, #2563eb);
+  }
+  header{
+    padding: 10mm 10mm 6mm 26mm;
+    display:flex; align-items:flex-start; justify-content:space-between; gap:8mm;
+  }
+  .left h1{ margin:0; font-size:28pt; letter-spacing:0.8px; }
+  .left .tag{ margin-top:2mm; font-size:11pt; color:#6b7280; text-transform:uppercase; letter-spacing:2px; }
+  .badge{
+    width:32mm; height:32mm; border-radius:999px;
+    background:#111827; color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:18pt;
+    box-shadow: 0 10px 30px rgba(17,24,39,0.18);
+  }
+
+  .contacts{
+    margin-top:6mm;
+    padding-left:26mm;
+    padding-right:10mm;
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:4mm 10mm;
+    font-size:10pt; color:#374151;
+  }
+  .contacts .item b{ color:#111827; }
+  .hr{
+    margin:6mm 10mm 0 26mm;
+    height:1px; background:#e5e7eb;
+  }
+  main{ padding:10mm 10mm 10mm 26mm; min-height:190mm; }
+
+  footer{
+    position:absolute; left:26mm; right:10mm; bottom:8mm;
+    font-size:9pt; color:#6b7280;
+    display:flex; justify-content:space-between; border-top:1px solid #e5e7eb; padding-top:3mm;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="ribbon"></div>
+
+  <header>
+    <div class="left">
+      <h1>COMPANY NAME</h1>
+      <div class="tag">Business • Services • Solutions</div>
+    </div>
+    <div class="badge">CN</div>
+  </header>
+
+  <div class="contacts">
+    <div class="item"><b>Address:</b> Street, City, State</div>
+    <div class="item"><b>Phone:</b> 0800 000 0000</div>
+    <div class="item"><b>Email:</b> info@company.com</div>
+    <div class="item"><b>Website:</b> www.company.com</div>
+  </div>
+
+  <div class="hr"></div>
+
+  <main>
+    <!-- Your letter content -->
+  </main>
+
+  <footer>
+    <div>COMPANY NAME</div>
+    <div>Powered by Professionalism</div>
+  </footer>
+</div>
+</body>
+</html>

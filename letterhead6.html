@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Letterhead 01</title>
+<style>
+  @page { size: A4; margin: 10mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: #1f2937; }
+  .page {
+    width: 190mm; height: 277mm;
+    position: relative;
+    background: #fff;
+    border: 1px solid #eef2f7;
+    overflow: hidden;
+  }
+  .topbar {
+    height: 10mm;
+    background: linear-gradient(90deg, #0f172a, #1d4ed8, #a855f7);
+  }
+  header {
+    padding: 10mm 10mm 6mm;
+    display: grid;
+    grid-template-columns: 1fr 70mm;
+    gap: 8mm;
+    align-items: start;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 30pt;
+    letter-spacing: 0.5px;
+    line-height: 1.05;
+  }
+  .brand .tagline {
+    margin-top: 3mm;
+    font-size: 12pt;
+    color: #475569;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+  }
+  .contact {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 6mm;
+    background: #f8fafc;
+    font-size: 10pt;
+    line-height: 1.45;
+  }
+  .contact b { color: #0f172a; }
+  .divider {
+    height: 2px;
+    margin: 0 10mm;
+    background: linear-gradient(90deg, #1d4ed8, #a855f7);
+    opacity: 0.65;
+  }
+  main {
+    padding: 10mm;
+    min-height: 190mm;
+  }
+  footer {
+    position: absolute;
+    left: 10mm; right: 10mm; bottom: 8mm;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 3mm;
+    font-size: 9pt;
+    color: #64748b;
+    display: flex;
+    justify-content: space-between;
+    gap: 6mm;
+  }
+  .muted { color: #64748b; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="topbar"></div>
+
+    <header>
+      <div class="brand">
+        <h1>COMPANY NAME</h1>
+        <div class="tagline">Your Tagline / Service Line</div>
+      </div>
+
+      <div class="contact">
+        <div><b>Address:</b> Street, City, State</div>
+        <div><b>Phone:</b> 0800 000 0000</div>
+        <div><b>Email:</b> info@company.com</div>
+        <div><b>Website:</b> www.company.com</div>
+      </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <main>
+      <!-- Your letter content goes here -->
+    </main>
+
+    <footer>
+      <div>COMPANY NAME</div>
+      <div class="muted">Integrity • Excellence • Service</div>
+      <div class="muted">RC: ________</div>
+    </footer>
+  </div>
+</body>
+</html>

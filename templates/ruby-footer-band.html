@@ -1,0 +1,24 @@
+<section class="letter-page tpl-ruby-footer-band">
+    <div class="template-main">
+        <header class="template-header">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_name}}</h1>
+                    {{#tagline}}<div class="tagline">{{tagline}}</div>{{/tagline}}
+                </div>
+            </div>
+            <ul class="contact-list">
+                {{#address}}<li>{{address}}</li>{{/address}}
+                {{#email}}<li>{{email}}</li>{{/email}}
+            </ul>
+        </header>
+        <div class="letter-body"></div>
+        <footer class="footer-contact">
+            {{#phone}}<div><span class="label">Phone</span><br>{{phone}}</div>{{/phone}}
+            {{#mobile}}<div><span class="label">Mobile</span><br>{{mobile}}</div>{{/mobile}}
+            {{#website}}<div><span class="label">Website</span><br>{{website}}</div>{{/website}}
+            {{#social_link}}<div><span class="label">Social</span><br>{{social_link}}</div>{{/social_link}}
+        </footer>
+    </div>
+</section>

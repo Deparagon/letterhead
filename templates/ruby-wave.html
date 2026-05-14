@@ -1,0 +1,21 @@
+<section class="letter-page tpl-ruby-wave">
+    <div class="template-main">
+        <header class="template-header">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_upper}}</h1>
+                    {{#tagline}}<div class="tagline">{{tagline}}</div>{{/tagline}}
+                </div>
+            </div>
+        </header>
+        <div class="letter-body"></div>
+        <ul class="contact-list">
+            {{#address}}<li><span class="label">Address:</span> {{address}}</li>{{/address}}
+            {{#phone}}<li><span class="label">Phone:</span> {{phone}}</li>{{/phone}}
+            {{#mobile}}<li><span class="label">Mobile:</span> {{mobile}}</li>{{/mobile}}
+            {{#email}}<li><span class="label">Email:</span> {{email}}</li>{{/email}}
+            {{#website}}<li><span class="label">Web:</span> {{website}}</li>{{/website}}
+        </ul>
+    </div>
+</section>

@@ -1,0 +1,21 @@
+<section class="letter-page tpl-black-gold-split">
+    <div class="template-main">
+        <header class="template-header" style="margin-top: 1mm;">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_upper}}</h1>
+                    {{#services}}<div class="tagline">{{services}}</div>{{/services}}
+                </div>
+            </div>
+            <ul class="contact-list">
+                {{#phone}}<li><span class="label">P:</span> {{phone}}</li>{{/phone}}
+                {{#phone_alt}}<li><span class="label">P2:</span> {{phone_alt}}</li>{{/phone_alt}}
+                {{#email}}<li><span class="label">E:</span> {{email}}</li>{{/email}}
+                {{#address}}<li><span class="label">A:</span> {{address}}</li>{{/address}}
+            </ul>
+        </header>
+        {{#tagline}}<div class="wide-tagline">{{tagline}}</div>{{/tagline}}
+        <div class="letter-body"></div>
+    </div>
+</section>

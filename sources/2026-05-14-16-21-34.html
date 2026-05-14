@@ -1,0 +1,769 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Femmight Royal Enterprise</title>
+    <style>
+.letter-page {
+    width: 210mm;
+    height: 297mm;
+    position: relative;
+    overflow: hidden;
+    background: #fff;
+    color: #1f2933;
+    font-family: "Segoe UI", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.letter-page * {
+    box-sizing: border-box;
+}
+
+.brand-lockup {
+    display: flex;
+    gap: 4mm;
+    align-items: center;
+}
+
+.mark {
+    width: 16mm;
+    height: 16mm;
+    display: grid;
+    place-items: center;
+    font-size: 14pt;
+    font-weight: 800;
+    line-height: 1;
+    flex: 0 0 auto;
+}
+
+.company {
+    margin: 0;
+    font-size: 24pt;
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.tagline {
+    margin-top: 1.5mm;
+    font-size: 9.5pt;
+    color: #5f6b7a;
+}
+
+.contact-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 8.6pt;
+    line-height: 1.45;
+}
+
+.contact-list li + li {
+    margin-top: 1.5mm;
+}
+
+.label {
+    font-weight: 700;
+}
+
+.letter-body {
+    position: absolute;
+    left: 24mm;
+    right: 24mm;
+    top: 72mm;
+    bottom: 44mm;
+    border-top: 1px solid rgba(120, 130, 145, .18);
+}
+
+.footer-contact {
+    position: absolute;
+    left: 20mm;
+    right: 20mm;
+    bottom: 12mm;
+    display: flex;
+    justify-content: space-between;
+    gap: 5mm;
+    font-size: 8.4pt;
+    line-height: 1.35;
+}
+
+.footer-contact > div {
+    min-width: 0;
+}
+
+.muted {
+    color: #667085;
+}
+
+.tpl-ruby-wave {
+    padding: 19mm 22mm;
+}
+.tpl-ruby-wave::before {
+    content: "";
+    position: absolute;
+    left: -18mm;
+    top: -20mm;
+    width: 62mm;
+    height: 62mm;
+    border-radius: 50%;
+    border: 11mm solid #d7193f;
+}
+.tpl-ruby-wave::after {
+    content: "";
+    position: absolute;
+    left: -4mm;
+    right: -4mm;
+    bottom: -8mm;
+    height: 30mm;
+    background: linear-gradient(165deg, transparent 0 32%, #d7193f 33% 42%, #20232a 43% 100%);
+}
+.tpl-ruby-wave .brand-lockup {
+    margin-left: 18mm;
+}
+.tpl-ruby-wave .mark {
+    color: #fff;
+    background: #d7193f;
+    border-radius: 50%;
+}
+.tpl-ruby-wave .contact-list {
+    position: absolute;
+    right: 22mm;
+    bottom: 32mm;
+    width: 54mm;
+    text-align: right;
+}
+
+.tpl-ruby-footer-band {
+    padding: 18mm 20mm;
+    border-top: 4mm solid #c9152f;
+    border-bottom: 4mm solid #2a2d34;
+}
+.tpl-ruby-footer-band::after {
+    content: "";
+    position: absolute;
+    left: 20mm;
+    right: 20mm;
+    bottom: 17mm;
+    height: 5mm;
+    background: #c9152f;
+}
+.tpl-ruby-footer-band .mark {
+    color: #c9152f;
+    border: 2px solid #c9152f;
+}
+.tpl-ruby-footer-band .footer-contact {
+    bottom: 24mm;
+}
+
+.tpl-cyan-corporate {
+    padding: 18mm;
+    border: 2mm solid #e9edf2;
+}
+.tpl-cyan-corporate::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 15mm;
+    background: linear-gradient(135deg, #0d89b8 0 22%, transparent 22% 100%);
+    border-bottom: 1mm solid #152536;
+}
+.tpl-cyan-corporate::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 74mm;
+    height: 28mm;
+    background: linear-gradient(135deg, transparent 0 28%, #0d89b8 28% 44%, #152536 44% 100%);
+}
+.tpl-cyan-corporate .mark {
+    color: #fff;
+    background: #0d89b8;
+}
+
+.tpl-gold-bottom {
+    padding: 18mm 20mm;
+    border-bottom: 16mm solid #2f3137;
+}
+.tpl-gold-bottom::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 16mm;
+    width: 58mm;
+    height: 11mm;
+    background: linear-gradient(120deg, transparent 0 20%, #e8a81c 20% 100%);
+}
+.tpl-gold-bottom .mark {
+    color: #e8a81c;
+    border: 2px solid #e8a81c;
+}
+.tpl-gold-bottom .footer-contact {
+    color: #fff;
+    bottom: 5mm;
+}
+
+.tpl-black-gold-split {
+    padding: 18mm 20mm;
+}
+.tpl-black-gold-split::before,
+.tpl-black-gold-split::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 19mm;
+    background: linear-gradient(120deg, #2a2d34 0 42%, #f5ad18 42% 55%, transparent 55% 100%);
+}
+.tpl-black-gold-split::before {
+    top: 0;
+}
+.tpl-black-gold-split::after {
+    bottom: 0;
+    transform: rotate(180deg);
+}
+.tpl-black-gold-split .mark {
+    color: #fff;
+    background: #2a2d34;
+}
+
+.tpl-blue-ribbon {
+    padding: 22mm 24mm;
+}
+.tpl-blue-ribbon::before,
+.tpl-blue-ribbon::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 30mm;
+    background: radial-gradient(90mm 20mm at 50% 100%, transparent 55%, #2847df 56% 65%, #161a35 66% 100%);
+}
+.tpl-blue-ribbon::before {
+    top: -14mm;
+}
+.tpl-blue-ribbon::after {
+    bottom: -14mm;
+    transform: rotate(180deg);
+}
+.tpl-blue-ribbon .brand-lockup {
+    justify-content: center;
+    text-align: center;
+    margin-top: 18mm;
+}
+.tpl-blue-ribbon .mark {
+    color: #2847df;
+    border: 2px solid #2847df;
+    border-radius: 50%;
+}
+.tpl-blue-ribbon .contact-list {
+    position: absolute;
+    right: 24mm;
+    bottom: 34mm;
+    text-align: right;
+}
+
+.tpl-coral-corner {
+    padding: 19mm 21mm;
+    border: 1mm solid #0f2d33;
+}
+.tpl-coral-corner::before,
+.tpl-coral-corner::after {
+    content: "";
+    position: absolute;
+    width: 72mm;
+    height: 38mm;
+    background: #0f2d33;
+}
+.tpl-coral-corner::before {
+    top: 0;
+    left: 0;
+    border-bottom-right-radius: 48mm;
+    box-shadow: 16mm 0 0 #ff9b87;
+}
+.tpl-coral-corner::after {
+    right: 0;
+    bottom: 0;
+    border-top-left-radius: 48mm;
+    box-shadow: -16mm 0 0 #ff9b87;
+}
+.tpl-coral-corner .brand-lockup {
+    color: #fff;
+}
+.tpl-coral-corner .mark {
+    color: #fff;
+    border: 2px solid #ff9b87;
+}
+.tpl-coral-corner .company,
+.tpl-coral-corner .tagline {
+    color: #fff;
+}
+
+.tpl-navy-gold-top {
+    padding: 20mm;
+    border-top: 4mm solid #3f4658;
+    border-bottom: 4mm solid #1d2230;
+}
+.tpl-navy-gold-top::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 72mm;
+    width: 44mm;
+    height: 12mm;
+    background: #f2bd2e;
+}
+.tpl-navy-gold-top::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 34mm;
+    height: 34mm;
+    background: linear-gradient(135deg, transparent 0 50%, #e7eaee 50% 100%);
+}
+.tpl-navy-gold-top .mark {
+    color: #f2bd2e;
+    border: 2px solid #f2bd2e;
+}
+
+.tpl-green-wave {
+    padding: 18mm 20mm;
+}
+.tpl-green-wave::before,
+.tpl-green-wave::after {
+    content: "";
+    position: absolute;
+    left: -6mm;
+    right: -6mm;
+    height: 34mm;
+    background: radial-gradient(110mm 26mm at 28% 100%, #fff 0 34%, #26b99a 35% 52%, #14826f 53% 100%);
+}
+.tpl-green-wave::before {
+    top: -12mm;
+}
+.tpl-green-wave::after {
+    bottom: -12mm;
+    transform: rotate(180deg);
+}
+.tpl-green-wave .content-grid {
+    display: grid;
+    grid-template-columns: 45mm 1fr;
+    gap: 12mm;
+    margin-top: 24mm;
+}
+.tpl-green-wave .mark {
+    color: #fff;
+    background: #14826f;
+    border-radius: 50%;
+}
+.tpl-green-wave .contact-list {
+    color: #14826f;
+}
+
+.tpl-minimal-red {
+    padding: 18mm 21mm;
+    border-top: 3mm solid #2d3036;
+    border-bottom: 3mm solid #2d3036;
+}
+.tpl-minimal-red::before {
+    content: "";
+    position: absolute;
+    top: 3mm;
+    left: 0;
+    right: 0;
+    height: 2mm;
+    background: #e31d36;
+}
+.tpl-minimal-red::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 3mm;
+    width: 42mm;
+    height: 12mm;
+    background: #e31d36;
+}
+.tpl-minimal-red .mark {
+    color: #fff;
+    background: #e31d36;
+}
+
+.tpl-blue-grid {
+    padding: 18mm 20mm;
+    border: 1mm solid #2d435b;
+}
+.tpl-blue-grid::before,
+.tpl-blue-grid::after {
+    content: "";
+    position: absolute;
+    width: 42mm;
+    height: 42mm;
+    background:
+        linear-gradient(90deg, #f9b321 0 48%, transparent 48% 52%, #1b5fae 52% 100%),
+        linear-gradient(#fff 0 48%, transparent 48% 52%, #1b5fae 52% 100%);
+}
+.tpl-blue-grid::before {
+    top: 0;
+    left: 0;
+}
+.tpl-blue-grid::after {
+    right: 0;
+    bottom: 0;
+    transform: rotate(180deg);
+}
+.tpl-blue-grid .mark {
+    color: #fff;
+    background: #1b5fae;
+    border-radius: 4mm;
+}
+
+.tpl-cyan-footer {
+    padding: 20mm 22mm;
+    border-top: 3mm solid #172131;
+    border-bottom: 4mm solid #172131;
+}
+.tpl-cyan-footer::before {
+    content: "";
+    position: absolute;
+    top: 3mm;
+    right: 0;
+    width: 72mm;
+    height: 6mm;
+    background: #0aa6d9;
+}
+.tpl-cyan-footer::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 4mm;
+    height: 12mm;
+    background: linear-gradient(90deg, #0aa6d9 0 50%, #eef5f8 50% 100%);
+}
+.tpl-cyan-footer .mark {
+    color: #0aa6d9;
+    border: 2px solid #0aa6d9;
+    border-radius: 50%;
+}
+
+.tpl-yellow-industrial {
+    padding: 20mm 22mm;
+    border: 5mm solid #f5be12;
+}
+.tpl-yellow-industrial::before,
+.tpl-yellow-industrial::after {
+    content: "";
+    position: absolute;
+    width: 64mm;
+    height: 26mm;
+    background: #15171b;
+}
+.tpl-yellow-industrial::before {
+    left: 0;
+    top: 0;
+    clip-path: polygon(0 0, 100% 0, 78% 100%, 0 100%);
+}
+.tpl-yellow-industrial::after {
+    right: 0;
+    bottom: 0;
+    clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+}
+.tpl-yellow-industrial .mark {
+    color: #15171b;
+    background: #f5be12;
+}
+
+.tpl-red-blue-corners {
+    padding: 18mm 20mm;
+}
+.tpl-red-blue-corners::before,
+.tpl-red-blue-corners::after {
+    content: "";
+    position: absolute;
+    width: 54mm;
+    height: 54mm;
+    background: linear-gradient(135deg, #e31f37 0 34%, #14385d 34% 67%, transparent 67% 100%);
+}
+.tpl-red-blue-corners::before {
+    top: 0;
+    right: 0;
+}
+.tpl-red-blue-corners::after {
+    bottom: 0;
+    left: 0;
+    transform: rotate(180deg);
+}
+.tpl-red-blue-corners .mark {
+    color: #fff;
+    background: #14385d;
+}
+
+.tpl-purple-bands {
+    padding: 19mm 21mm;
+    border-top: 3mm solid #332a38;
+    border-bottom: 3mm solid #332a38;
+}
+.tpl-purple-bands::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 3mm;
+    width: 80mm;
+    height: 16mm;
+    background: linear-gradient(135deg, transparent 0 20%, #a2238e 20% 100%);
+}
+.tpl-purple-bands::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 3mm;
+    width: 75mm;
+    height: 14mm;
+    background: #a2238e;
+}
+.tpl-purple-bands .mark {
+    color: #fff;
+    background: #a2238e;
+    border-radius: 50%;
+}
+
+.tpl-teal-modern {
+    padding: 20mm 22mm;
+}
+.tpl-teal-modern::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 86mm;
+    height: 18mm;
+    background: #08a9d6;
+    border-bottom-left-radius: 18mm;
+}
+.tpl-teal-modern::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 17mm;
+    background: linear-gradient(90deg, #2d3036 0 28%, #08a9d6 28% 100%);
+}
+.tpl-teal-modern .mark {
+    color: #fff;
+    background: #08a9d6;
+    border-radius: 50%;
+}
+
+.tpl-magenta-side {
+    padding: 18mm 20mm 18mm 27mm;
+}
+.tpl-magenta-side::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 9mm;
+    background: #d82356;
+}
+.tpl-magenta-side::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 36mm;
+    width: 7mm;
+    height: 56mm;
+    background: #d82356;
+}
+.tpl-magenta-side .mark {
+    color: #fff;
+    background: #d82356;
+}
+
+.tpl-forest-frame {
+    padding: 18mm 20mm;
+    border-top: 7mm solid #0c5a40;
+    border-bottom: 7mm solid #0c5a40;
+}
+.tpl-forest-frame::before,
+.tpl-forest-frame::after {
+    content: "";
+    position: absolute;
+    width: 34mm;
+    height: 34mm;
+    border-radius: 50%;
+    border: 10mm solid #ff7c2f;
+}
+.tpl-forest-frame::before {
+    top: -20mm;
+    left: -8mm;
+}
+.tpl-forest-frame::after {
+    bottom: -20mm;
+    right: -8mm;
+}
+.tpl-forest-frame .mark {
+    color: #fff;
+    background: #0c5a40;
+    border-radius: 50%;
+}
+
+.template-main {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    min-height: 100%;
+}
+
+.template-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12mm;
+}
+
+.template-header .contact-list {
+    max-width: 70mm;
+    text-align: right;
+}
+
+.content-grid {
+    position: relative;
+    z-index: 1;
+}
+
+.wide-tagline {
+    margin-top: 7mm;
+    padding-top: 3mm;
+    border-top: 1px solid rgba(120, 130, 145, .2);
+    font-size: 10pt;
+    color: #56616f;
+}
+    </style>
+<style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            min-height: 100%;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .screen-toolbar {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 12px 18px;
+            background: #111827;
+            color: #fff;
+            box-shadow: 0 8px 24px rgba(17, 24, 39, .18);
+        }
+
+        .screen-toolbar strong {
+            font-size: 15px;
+        }
+
+        .toolbar-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .toolbar-actions a,
+        .toolbar-actions button {
+            border: 1px solid rgba(255, 255, 255, .24);
+            border-radius: 7px;
+            background: #fff;
+            color: #111827;
+            padding: 9px 12px;
+            font: inherit;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .sheet-wrap {
+                    }
+
+        .sheet {
+            width: 210mm;
+            height: 297mm;
+            margin: 0;
+            background: #fff;
+            box-shadow: none;
+        }
+
+        @media print {
+            html,
+            body {
+                width: 210mm;
+                height: 297mm;
+                background: #fff;
+            }
+
+            .screen-toolbar {
+                display: none;
+            }
+
+            .sheet-wrap {
+                padding: 0;
+            }
+
+            .sheet {
+                margin: 0;
+                box-shadow: none;
+                width: 210mm;
+                height: 297mm;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="sheet-wrap">
+        <div class="sheet">
+            <section class="letter-page tpl-magenta-side">
+    <div class="template-main">
+        <header class="template-header">
+            <div class="brand-lockup">
+                <div class="mark">FR</div>
+                <div>
+                    <h1 class="company">Femmight Royal Enterprise</h1>
+                    <div class="tagline">Integrity, Excellence and Service</div>
+                </div>
+            </div>
+            <ul class="contact-list">
+                <li>0800 000 0000</li>
+                <li>0700 000 0000</li>
+                <li>info@company.com</li>
+                <li>No. 165 Station Road, Osogbo, Osun State, Nigeria</li>
+            </ul>
+        </header>
+        <div class="letter-body"></div>
+        <footer class="footer-contact">
+            <div>www.company.com</div>
+            <div>RC 000000</div>
+        </footer>
+    </div>
+</section>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<style>
+    @page { size: A4; margin: 0; }
+    .page {
+        width: 210mm; height: 297mm; padding: 0; margin:-25pt!important;
+        display: flex; font-family: 'Inter', sans-serif;
+    }
+    .sidebar {
+        width: 60mm; background: #2d3436; color: white;
+        padding: 20mm 10mm; display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .main-content {
+        flex: 1; padding: 20mm; position: relative;
+    }
+    .brand-name { font-size: 40pt; font-weight: 800; color: #d63031; text-transform: uppercase; }
+    .contact-item { margin-bottom: 20px; font-size: 9pt; line-height: 1.4; opacity: 0.9; }
+    .contact-label { font-weight: bold; display: block; color: #fab1a0; text-transform: uppercase; font-size: 7pt; }
+</style>
+
+<div class="page">
+    <div class="sidebar">
+        <div>
+            <div class="contact-item">
+                <span class="contact-label">Address</span>
+                Beside Modson Filling Station, <br> Old Prime Filling Station, Prime Area Ofatedo<br> Osogbo, Osun State.
+            </div>
+            <div class="contact-item">
+                <span class="contact-label">Phone</span>
+                  0816 415 4128  &nbsp; / &nbsp;  0705 956 22 11
+            </div>
+        </div>
+        <div class="contact-item" style="border-top: 1px solid #555; pt: 10px;">
+            <small>EST. 2020</small>
+        </div>
+    </div>
+    <div class="main-content">
+        <div class="brand-name"> KOTEM </div>
+        <div style="letter-spacing: 3px; font-size: 16pt; color: #636e72;">ENTERPRISE</div>
+        <hr style="margin-top: 20px; border: 0; border-top: 1px solid #eee;">
+    </div>
+</div>

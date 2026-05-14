@@ -1,0 +1,23 @@
+<section class="letter-page tpl-green-wave">
+    <div class="template-main content-grid">
+        <aside>
+            <ul class="contact-list">
+                {{#address}}<li><span class="label">Address</span><br>{{address}}</li>{{/address}}
+                {{#phone}}<li><span class="label">Phone</span><br>{{phone}}</li>{{/phone}}
+                {{#mobile}}<li><span class="label">Mobile</span><br>{{mobile}}</li>{{/mobile}}
+                {{#email}}<li><span class="label">Email</span><br>{{email}}</li>{{/email}}
+                {{#website}}<li><span class="label">Website</span><br>{{website}}</li>{{/website}}
+            </ul>
+        </aside>
+        <header>
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_name}}</h1>
+                    {{#tagline}}<div class="tagline">{{tagline}}</div>{{/tagline}}
+                </div>
+            </div>
+        </header>
+    </div>
+    <div class="letter-body" style="top: 83mm;"></div>
+</section>

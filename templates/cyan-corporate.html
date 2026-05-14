@@ -1,0 +1,25 @@
+<section class="letter-page tpl-cyan-corporate">
+    <div class="template-main">
+        <header class="template-header">
+            <div class="brand-lockup">
+                <div class="mark">{{company_initials}}</div>
+                <div>
+                    <h1 class="company">{{company_name}}</h1>
+                    {{#services}}<div class="tagline">{{services}}</div>{{/services}}
+                </div>
+            </div>
+            <ul class="contact-list">
+                {{#address}}<li><span class="label">Address:</span> {{address}}</li>{{/address}}
+                {{#phone}}<li><span class="label">Phone:</span> {{phone}}</li>{{/phone}}
+                {{#email}}<li><span class="label">Email:</span> {{email}}</li>{{/email}}
+            </ul>
+        </header>
+        {{#tagline}}<div class="wide-tagline">{{tagline}}</div>{{/tagline}}
+        <div class="letter-body"></div>
+        <footer class="footer-contact">
+            {{#website}}<div>{{website}}</div>{{/website}}
+            {{#social_link}}<div>{{social_link}}</div>{{/social_link}}
+            {{#registration}}<div>{{registration}}</div>{{/registration}}
+        </footer>
+    </div>
+</section>
